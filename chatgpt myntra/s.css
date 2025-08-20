@@ -1,0 +1,103 @@
+.maindiv{
+    border: 5px solid blue;
+    width: 100%;
+    height: 60vh;
+}
+
+.div1{
+    border: 5px solid pink;
+    height: 6vh;
+    display: flex;
+}
+.box1{
+    border: 5px solid red;
+    height: 5vh;
+    display: flex;
+    flex-direction: row;
+    width: 40%;
+}
+.div2{
+    border: 5px solid orange;
+    display: flex;
+    height: 10vh;
+}
+.box2{
+    border: 5px solid rgb(128, 128, 0);
+    /* height: 9; */
+    width: 50%;
+    /* display: flex; */
+    
+    flex-direction: row;
+}
+.box21,.box22{
+    border: 5px solid burlywood;
+    width: 100%;
+    display: inline-block;
+    height: 3.5vh;
+}
+.div3{
+    border: 5px solid blueviolet;
+    height: 80px;
+    display: flex;
+}
+.box3{
+    border: 5px solid rgb(162, 233, 19);
+    height: 90%;
+    /* flex-direction: row; */
+    width: 40%;
+    display: flex;
+}
+.box31{
+    border: 5px solid rgb(94, 104, 89);
+    width: 98%;
+    height: 30px;
+    display: inline-block;
+    /* flex-direction: column-reverse; */
+    }
+    .box312{
+        border: 5px solid rgb(94, 104, 89);
+        width: 98%;
+        height: 24px;
+        margin-bottom: 80%;
+        /* flex-direction: column-reverse; */
+    }
+    
+.box32{
+    border: 5px solid aquamarine;
+    width: 100%;
+    height: 60px;
+    display: block-flex;
+    flex-direction: row;
+}
+
+.box331,.box332,.box333{
+border: 5px solid brown;
+height: 60px;
+width: 40%;
+
+width: 100%;
+/* display: flex; */
+/* flex-direction: column; */
+
+}
+.div4{
+    border: 5px solid cadetblue;
+    height: 15%;
+    display: flex;
+}
+.box41{
+    border: 5px solid chocolate;
+    height: 75px;
+    width: 50%;
+}
+.div5{
+    border: 5px solid darkcyan;
+    height: 10%;
+    display: flex;
+
+}
+.box51{
+    border: 5px solid darkred;
+  height: 85%;
+  width: 60%;
+}

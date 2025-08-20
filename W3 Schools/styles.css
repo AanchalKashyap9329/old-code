@@ -1,0 +1,17 @@
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+.box{
+    background-color: aqua;
+}
+.box1{
+color: red;
+padding: 10px;
+}
+.box2{
+    color: yellow;
+}

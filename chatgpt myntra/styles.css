@@ -1,0 +1,13 @@
+*{
+    border: 1px solid black;
+    height:100%;
+}
+.main{
+    display:block;
+    width:100%;
+    height:100vh;
+}
+.D1,.D2,.D3,.D4,.D5{
+    border :1px solid rgb(190, 185, 185);
+    height:19vh;
+}

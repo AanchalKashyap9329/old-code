@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Shuffling</title>
+</head>
+<body>
+
+    <h2>Room Shuffling System</h2>
+    
+    <label>Enter Total Students: </label>
+    <input type="number" id="totalStudents"><br><br>
+    
+    <label>Enter Student Names (comma-separated): </label>
+    <input type="text" id="studentNames"><br><br>
+    
+    <label>Enter Total Rooms Available: </label>
+    <input type="number" id="totalRooms"><br><br>
+    
+    <label>Enter Pair Size (students per room): </label>
+    <input type="number" id="pairSize" value="2"><br><br>
+    
+    <button onclick="shuffleAndAssignRooms()">Shuffle & Assign Rooms</button>
+
+    <h3>Room Assignments:</h3>
+    <pre id="output"></pre>
+
+    <script>
+        function shuffleArray(array) {
+            for (let i = array.length - 1; i > 0; i--) {
+                let j = Math.floor(Math.random() * (i + 1));
+                [array[i], array[j]] = [array[j], array[i]]; // Swap elements
+            }
+        }
+
+        function assignRooms(students, rooms, pairSize) {
+            shuffleArray(students); // Shuffle student list randomly
+            let roomAssignments = {};
+            let index = 0;
+
+            for (let roomNumber = 1; roomNumber <= rooms; roomNumber++) {
+                let roomPair = students.slice(index, index + pairSize);
+                if (roomPair.length === pairSize) {
+                    roomAssignments[`Room ${roomNumber}`] = roomPair;
+                    index += pairSize;
+                }
+            }
+
+            return roomAssignments;
+        }
+
+        function shuffleAndAssignRooms() {
+            let totalStudents = parseInt(document.getElementById("totalStudents").value);
+            let students = document.getElementById("studentNames").value.split(",").map(name => name.trim());
+            let totalRooms = parseInt(document.getElementById("totalRooms").value);
+            let pairSize = parseInt(document.getElementById("pairSize").value);
+
+            if (students.length !== totalStudents) {
+                alert("Number of students entered does not match the total students count!");
+                return;
+            }
+
+            let roomAssignments = assignRooms(students, totalRooms, pairSize);
+            let outputText = "New Room Assignments:\n";
+
+            for (let room in roomAssignments) {
+                outputText += `${room}: ${roomAssignments[room].join(" & ")}\n`;
+            }
+
+            document.getElementById("output").textContent = outputText;
+        }
+    </script>
+
+</body>
+</html>
